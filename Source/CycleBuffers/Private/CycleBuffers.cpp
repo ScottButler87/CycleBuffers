@@ -48,11 +48,11 @@ namespace
 	{
 	public:
 		inline static constexpr FFactoryCollectFuelSignature FactoryCollectFuelPtr =
-			static_cast<FFactoryCollectFuelSignature>(&AFGBuildableGeneratorFuel::Factory_CollectFuel);
+			static_cast<FFactoryCollectFuelSignature>(&FGeneratorFuelAccessor::Factory_CollectFuel);
 
 		inline static constexpr FFactoryCollectSupplementalSignature FactoryCollectSupplementalPtr =
 			static_cast<FFactoryCollectSupplementalSignature>(
-				&AFGBuildableGeneratorFuel::Factory_CollectSupplementalResource);
+				&FGeneratorFuelAccessor::Factory_CollectSupplementalResource);
 
 		static auto GetFuelLoadAmountMember()
 		{
